@@ -1,0 +1,7 @@
+node_modules/
+dist/
+*.js.map
+.DS_Store
+*.local
+codedb.snapshot
+docs/superpowers/
